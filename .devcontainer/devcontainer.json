@@ -1,0 +1,15 @@
+{
+  "name": "Jay-Bomb",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-24-bookworm",
+  "forwardPorts": [
+    5173
+  ],
+  "portsAttributes": {
+    "5173": {
+      "label": "Play Jay-Bomb",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "postCreateCommand": "npm ci",
+  "postStartCommand": "nohup sh -c 'npm run dev > /tmp/jay-bomb.log 2>&1' &"
+}
