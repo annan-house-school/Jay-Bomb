@@ -1,0 +1,1 @@
+ALTER TABLE `matches` ADD `reward` integer DEFAULT 5000 NOT NULL;
